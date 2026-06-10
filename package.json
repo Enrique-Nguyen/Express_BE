@@ -1,0 +1,28 @@
+{
+  "name": "tlu-learning-materials-be",
+  "version": "1.0.0",
+  "description": "Hoc BE ExpressJs",
+  "keywords": [
+    "BE",
+    "Self-study"
+  ],
+  "homepage": "https://github.com/Enrique-Nguyen/Express_BE#readme",
+  "bugs": {
+    "url": "https://github.com/Enrique-Nguyen/Express_BE/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Enrique-Nguyen/Express_BE.git"
+  },
+  "license": "ISC",
+  "author": "Enrique",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --inspect ./index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
